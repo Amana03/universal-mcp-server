@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "universal-mcp": {
+      "command": "node",
+      "args": [
+        "/home/akari/MMMCP/universal-mcp-server/build/index.js"
+      ]
+    }
+  }
+}
