@@ -2,6 +2,10 @@
 
 OpenAIとClaude両対応のModel Context Protocolサーバー実装
 
+<a href="https://glama.ai/mcp/servers/@Amana03/universal-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Amana03/universal-mcp-server/badge" alt="Universal Server MCP server" />
+</a>
+
 ## 特徴
 
 - ✅ **マルチモード対応**
